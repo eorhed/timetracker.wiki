@@ -3,7 +3,7 @@ Bienvenidos a la Wiki de TimeTracker!
 # **Índice**
 - [[Abstract|Abstract]]
 
-- [Introducción](#Introducción)
+- [[Introducción|Introducción]]
 
 - [Estado del arte](#Estado-del-arte)
 
