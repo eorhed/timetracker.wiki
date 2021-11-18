@@ -1,4 +1,3 @@
->* **[Resumen](Resumen)**
 >* [[Conclusiones|Conclusiones]]
 >* [[Recursos y licencias de uso|Recursos-y-licencias]]
 >* [[Trabajo futuro|Trabajo-futuro]]
