@@ -1,7 +1,7 @@
 Bienvenidos a la Wiki de TimeTracker!
 
 # **Índice**
-- [Abstract](#Abstract)
+- [[Abstract|Abstract]]
 
 - [Introducción](#Introducción)
 
