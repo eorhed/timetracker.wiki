@@ -1,10 +1,12 @@
+[**Conclusiones**](Resumen-de-las-conclusiones)
+  **> Resumen**
 >* [[Conclusiones|Conclusiones]]
 >* [[Recursos y licencias de uso|Recursos-y-licencias]]
 >* [[Trabajo futuro|Trabajo-futuro]]
 
-### Resumen
+## Resumen
 
-La concepción de un proyecto siempre produce una de las mayores satisfacciones que se pueden sentir en la vida.  
+<br>La concepción de un proyecto siempre produce una de las mayores satisfacciones que se pueden sentir en la vida.  
 Concebir la idea, contemplar su nacimiento, ayudarlo a crecer para que prospere, y finalmente, disfrutar de la visión de su primer “vuelo libre”. 
 Es como el propio ciclo de la vida. En una vida frenética como la que vivimos, la importancia del tiempo, es capital, y resulta indispensable planificar bien, qué podemos hacer con el tiempo de existencia que se nos ha dado.
 
