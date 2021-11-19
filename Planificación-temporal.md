@@ -1,4 +1,3 @@
-# Planificación temporal
 
 Todo proyecto serio que se precie tiene, desde un inicio, unas fechas de entrega estipuladas por los clientes. Los desarrolladores de dicho proyecto por su parte, han de gestionar dicho tiempo para la realización de todas las tareas implicadas en el proyecto.
 
@@ -11,3 +10,5 @@ Mediante el uso de la aplicación _Gantt Project_, aplicación gratuita a dispos
 Todas las tareas descritas están desarrolladas por los cuatro integrantes del equipo _TimeTracker_. Sin embargo, en el ámbito de la implementación cabe destacar que se han subdividido en 4 grupos.
 
 Inicialmente la fecha de comienzo fue el 27 de Septiembre de 2021, donde se empezó a dividir toda la carga de trabajo, definir de forma somera las clases que podrían existir y las plataformas y lenguajes en los que se implementaría. Sin embargo, debido a proyectos paralelos que han ido surgiendo y a la dificultad a la hora de organizarse debido a la multitud de horarios distintos existentes en el grupo de trabajo, el proyecto se ha visto afectado sobre todo en el tiempo dedicado a la implementación. Todos estos contratiempos y su repercusión en el tiempo se ven reflejados en el Plan de Riesgos
+
+# <br><p align="right">[[Volver al índice|Home]]</p>
