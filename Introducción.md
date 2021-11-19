@@ -1,4 +1,4 @@
-[**Índice**](Home) > **> Introducción**
+[**Índice**](Home) **> Introducción**
 >* [[Motivación y objetivos|Motivación-y-objetivos]]
 >* [[Estructura del contenido|Estructura-del-contenido]]
 
