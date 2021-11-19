@@ -17,7 +17,7 @@ Es una herramienta que permite el seguimiento y registro del tiempo transcurrido
 
 <table><td>[[Acceso a la aplicación|https://clockify.me/]]</td></table>
 
-## <br>Toggl
+## <br />Toggl
 
 Esta aplicación es considerada como la más popular en el mercado. Aunque comparte la mayoría de funcionalidades que posee la anterior. Posee algunas sutiles diferencias que la distancian de su competencia. Una de ellas es su interfaz amigable, llena de pantallas emergentes que facilitan comenzar a trabajar a un usuario recién llegado. Quizás la característica más importante de todas, es la capacidad de realizar seguimiento de ingresos y planificación de equipos.
 
@@ -29,7 +29,7 @@ Esta aplicación es considerada como la más popular en el mercado. Aunque compa
 
 
 
-<br />A continuación, se ofrecen los enlaces de acceso a las otras aplicaciones probadas:
+<br /><br />A continuación, se ofrecen los enlaces de acceso a las otras aplicaciones probadas:
 
 <table><td>[[Todoist|https://todoist.com/es/]]</td><td>[[Everhour|https://everhour.com/]]</td><td>[[Rescuetime|https://www.rescuetime.com/]]</td></table>
 
