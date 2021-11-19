@@ -4,4 +4,4 @@
 
 ##
 
-# <br><p align="right">[[Motivación y objetivos|Motivación-y-objetivos]]</p>
+# <br><p align="right">[[Estructura del contenido|Estructura-del-contenido]]</p>
