@@ -29,3 +29,5 @@ A continuación, se ofrecen los enlaces de acceso a las otras aplicaciones proba
 Todoist [3] https://todoist.com/es/
 Everhour [4] https://everhour.com/
 Rescuetime [5] https://www.rescuetime.com/
+
+# <br><p align="right">[[Volver al índice|Home]]</p>
