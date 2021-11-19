@@ -1,4 +1,4 @@
-[**Conclusiones**](Resumen-de-las-conclusiones)
+[**Índice**](Home) > [**Conclusiones**](Resumen-de-las-conclusiones)
   **> Resumen de las conclusiones**
 >* [[Conclusiones y aprendizaje|Conclusiones-y-aprendizaje]]
 >* [[Recursos y licencias de uso|Recursos-y-licencias]]
