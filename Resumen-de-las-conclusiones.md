@@ -13,3 +13,5 @@ Es como el propio ciclo de la vida. En una vida frenética como la que vivimos, 
 En este trabajo colaborativo, se han aunado grandes esfuerzos para dar vida a un proyecto en forma de aplicación web, para que sea capaz de registrar el tiempo transcurrido en determinadas tareas, poder visualizar estadísticas y ejercer planificación sobre las mismas.
 
 Como veremos posteriormente en las conclusiones, este viaje no se encuentra exento de dificultades. Ser capaces de compaginar las diferentes vidas de los integrantes, aprender nuevos conocimientos, luchar contra el tiempo y entender la existencia de los fallos como parte inherente de nuestra existencia.
+
+# <br><p align="right">[[Recursos y licencias de uso|Recursos-y-licencias-de-uso]]</p>
