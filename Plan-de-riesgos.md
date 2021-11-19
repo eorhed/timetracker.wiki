@@ -33,7 +33,7 @@ Para que los riesgos sean fácilmente registrados, hemos confeccionado una tabla
 | Prevención | Realizar un profundo análisis sobre qué funcionalidades se van a desarrollar y adecuarlas a los requisitos del cliente(si existiese). <br>Además, revisión cada 4 semanas de la evolución del proyecto. |
 | Plan de contingencia | Se realizará una reunión con el cliente(de existir), después se concretará otra entre los integrantes para evaluar la casuística del nuevo problema o exigencias. Finalmente, se diseñarán y se implementarán los nuevos cambios. |
 | Probabilidad | **Infrecuente**. 40%<br>Generalmente, sucederá en una fase temprana del proyecto. |
-| Impacto | **Grave**. <br>4,4 días de retraso. |
+| Impacto | **Grave**. 4,4 días de retraso. |
 
 ```
 Cálculos:
