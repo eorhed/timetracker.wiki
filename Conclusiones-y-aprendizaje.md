@@ -4,7 +4,7 @@
 >* [[Recursos y licencias de uso|Recursos-y-licencias]]
 >* [[Trabajo futuro|Trabajo-futuro]]
 
-## Conclusiones y aprendizaje
+## <br>Conclusiones y aprendizaje
 
 <br>**_“Sic Parvis Magna...”_**
 
