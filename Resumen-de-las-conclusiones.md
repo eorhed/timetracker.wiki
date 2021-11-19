@@ -1,6 +1,6 @@
 [**Conclusiones**](Resumen-de-las-conclusiones)
   **> Resumen**
->* [[Conclusiones|Conclusiones]]
+>* [[Conclusiones y aprendizaje|Conclusiones-y-aprendizaje]]
 >* [[Recursos y licencias de uso|Recursos-y-licencias]]
 >* [[Trabajo futuro|Trabajo-futuro]]
 
