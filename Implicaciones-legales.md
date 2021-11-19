@@ -10,7 +10,7 @@ Para desarrollar nuestra aplicación, necesitamos contemplar los diferentes requ
 
 La información a los interesados, tanto las condiciones como los tratamientos han de estar explicadas de forma concisa, inteligible, de fácil acceso y con un lenguaje claro y sencillo. Es importante que el acuerdo de consentimiento del usuario sea claro y fácil de entender, de forma que el usuario sea consciente de las implicaciones y consecuencias al aceptar el contrato. 
 
-Hemos redactado nuestro propio Acuerdo de consentimiento, que explicita cada una de las directivas que deben entender y aceptar los usuarios de nuestro sistema.
+Hemos redactado nuestro propio [Acuerdo de consentimiento](https://github.com/eorhed/timetracker/wiki/Acuerdo-final-de-consentimiento-del-usuario), que explicita cada una de las directivas que deben entender y aceptar los usuarios de nuestro sistema.
 
 
 ## Derechos y obligaciones sobre los datos
