@@ -8,18 +8,19 @@ Para que los riesgos sean fácilmente registrados, hemos confeccionado una tabla
 
 
 | Ámbito | Valor |
-|------| --------|
+|---| ---|
 | Entidad afectada | Quién o qué ha sido afectado por el problema |
 | Descripción | Explicación concisa del posible riesgo |
 |Prevención | Qué medidas se pueden usar de forma preventiva para minimizar o evitar el riesgo |
 | Plan de contingencia | Qué se debe hacer si el riesgo se produce |
-| Probabilidad | Porcentaje estimado de que ocurra el riesgo.| 
+| Probabilidad | Porcentaje estimado de que ocurra el riesgo.<br><br>El rango de valoraciones de la probabilidad será:<br><br> <p align="center">Improbable: [0%-24%]; Infrecuente: [25%-49%];  Probable[50%-74%]; Frecuente: [75%-99%]; Seguro: [100%]</p> |
+| Impacto | Cuantificación del perjuicio que produce el riesgo o retraso que llevaría solventarlo.<br><br>Se utilizará la siguiente fórmula:<br><br>Impacto = Probabilidad * Magnitud,<br>siendo la magnitud el tiempo de retraso que puede producir el riesgo.<br><br> Usaremos **días** como unidad de tiempo.<br><br>El rango de valoraciones será:<br><br><p align="center">Muy leve: (< 1]; Leve: (1-2] días; Moderado: (2-4] días; Grave: (4-5 días]; Crítico: (>5) días.</p>|
 
-El rango de valoraciones será:
-
+``` 
+El rango de valoraciones de la probabilidad será:
 Improbable: [0%-24%]; Infrecuente: [25%-49%];  Probable[50%-74%]; Frecuente: [75%-99%]; Seguro: [100%]
-Impacto
-Cuantificación del perjuicio que produce el  riesgo o retraso que llevaría solventarlo.
+
+
 
 Se utilizará la siguiente fórmula:
 
@@ -31,7 +32,7 @@ El rango de valoraciones será:
 
 Muy leve: (< 1]; Leve: (1-2] días; Moderado: (2-4] días; Grave: (4-5 días]; Crítico: (>5) días.
 
-
+```
 
 
 
