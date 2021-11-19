@@ -7,8 +7,8 @@ Mediante el uso de la aplicación _Gantt Project_, aplicación gratuita a dispos
 
 ![Planificación temporal de la aplicación TimeTracker](https://i.imgur.com/RIJ6U5W.png)
 
-Todas las tareas descritas están desarrolladas por los cuatro integrantes del equipo _TimeTracker_. Sin embargo, en el ámbito de la implementación cabe destacar que se han subdividido en 4 grupos.
+Todas las tareas descritas están desarrolladas por los cuatro integrantes del equipo _TimeTracker_. Sin embargo, en el ámbito de la implementación cabe destacar que se han subdividido en 4 grupos. Por otra parte, la tarea de Formación se ha realizado debido a la novedad del lenguaje usado, donde cada uno de los integrantes se ha formado en el uso de PHP.
 
-Inicialmente la fecha de comienzo fue el 27 de Septiembre de 2021, donde se empezó a dividir toda la carga de trabajo, definir de forma somera las clases que podrían existir y las plataformas y lenguajes en los que se implementaría. Sin embargo, debido a proyectos paralelos que han ido surgiendo y a la dificultad a la hora de organizarse debido a la multitud de horarios distintos existentes en el grupo de trabajo, el proyecto se ha visto afectado sobre todo en el tiempo dedicado a la implementación. Todos estos contratiempos y su repercusión en el tiempo se ven reflejados en el Plan de Riesgos
+Inicialmente la fecha de comienzo fue el 27 de Septiembre de 2021, donde se empezó a dividir toda la carga de trabajo, definir de forma somera las clases que podrían existir y las plataformas y lenguajes en los que se implementaría. Sin embargo, debido a proyectos paralelos que han ido surgiendo y a la dificultad a la hora de organizarse debido a la multitud de horarios distintos existentes en el grupo de trabajo, el proyecto se ha visto afectado sobre todo en el tiempo dedicado a la implementación y al desarrollo de las pruebas. La fecha de entrega final no se ha visto retrasada, siendo esta el 22 de Noviembre de 2021. Todos estos contratiempos y su repercusión en el tiempo se ven reflejados en el Plan de Riesgos
 
 # <br><p align="right">[[Volver al índice|Home]]</p>
