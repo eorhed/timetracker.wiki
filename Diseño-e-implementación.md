@@ -1,6 +1,6 @@
 [**Índice**](Home)
   **> Diseño e implementación**
->* [Diagrama de la base de datos](#Diagrama-de-la-base-de-datos)
+>* [[Diseño de la Base de Datos|Base de Datos]]
 >* [Diagrama del modelo de clases](#Diagrama-del-modelo-de-clases)
 
 ##
