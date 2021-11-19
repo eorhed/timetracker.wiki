@@ -1,10 +1,10 @@
 [**Conclusiones**](Resumen-de-las-conclusiones)
-  **> Resumen**
+  **> Resumen de las conclusiones**
 >* [[Conclusiones y aprendizaje|Conclusiones-y-aprendizaje]]
 >* [[Recursos y licencias de uso|Recursos-y-licencias]]
 >* [[Trabajo futuro|Trabajo-futuro]]
 
-## <br>Resumen
+##
 
 <br>La concepción de un proyecto siempre produce una de las mayores satisfacciones que se pueden sentir en la vida.  
 Concebir la idea, contemplar su nacimiento, ayudarlo a crecer para que prospere, y finalmente, disfrutar de la visión de su primer “vuelo libre”. 
