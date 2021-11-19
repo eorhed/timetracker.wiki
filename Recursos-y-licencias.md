@@ -6,13 +6,13 @@
 
 ##
 ### Licencias
-* Licencia gratuita Visual Studio Code
+* [Licencia gratuita Visual Studio Code](https://visualstudio.microsoft.com/es/license-terms/devessentials/)
 > [Licencia de Creative Commons Zero (CC0 1.0 Universal)](https://en.wikipedia.org/wiki/Creative_Commons_license)
-* Licencia gratuita GitHub
+* [Licencia gratuita GitHub](https://docs.github.com/en/github/site-policy/github-open-source-applications-terms-and-conditions)
 > [Licencia MIT ](https://en.wikipedia.org/wiki/MIT_License)
-* Licencia gratuita GanttProject
+* [Licencia gratuita GanttProject](https://github.com/bardsoftware/ganttproject/blob/master/LICENSE)
 > [Licencia GPL (GNU General Public License)](https://en.wikipedia.org/wiki/GNU_General_Public_License)
-* Licencia gratuita Google Apps For Work
+* [Licencia gratuita Google Apps For Work](https://www.google.com/accounts/hosted/en/standard_terms.html)
 > [Licencia priopietaria](https://en.wikipedia.org/wiki/Proprietary_software)
 
 
