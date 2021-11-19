@@ -4,8 +4,6 @@ Para desarrollar nuestra aplicación, necesitamos contemplar los diferentes requ
 
 
 # Página: Regulación General de Protección de Datos(RGPD)
-
-
 ## Transparencia e información
 
 La información a los interesados, tanto las condiciones como los tratamientos han de estar explicadas de forma concisa, inteligible, de fácil acceso y con un lenguaje claro y sencillo. Es importante que el acuerdo de consentimiento del usuario sea claro y fácil de entender, de forma que el usuario sea consciente de las implicaciones y consecuencias al aceptar el contrato. 
