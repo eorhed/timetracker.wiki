@@ -1,4 +1,4 @@
-[**Conclusiones**](Resumen-de-las-conclusiones)
+[**Índice**](Home) > [**Conclusiones**](Resumen-de-las-conclusiones)
   **> Conclusiones y aprendizaje**
 >* [[Resumen|Resumen-de-las-conclusiones]]
 >* [[Recursos y licencias de uso|Recursos-y-licencias]]
@@ -32,4 +32,4 @@ En una fase temprana del proyecto se valoró entre diferentes [[herramientas col
 
 <br>Finalmente, el último punto de aprendizaje que nos gustaría resaltar(pero no el menos importante), es que aunque seamos personas con personalidad y carácter individuales, es importante entender que todos los integrantes siempre tienen algo positivo que aportar, y como hemos afirmado en el apartado [[Motivaciones|Motivaciones-y-objetivos]], el **potencial del grupo** cooperando al unísono, es mucho mayor que la suma del potencial individual de cada uno de sus integrantes.
 
-# <br><p align="right">[[Recursos y licencias de uso|Recursos-y-licencias-de-uso]]</p>
+# <br><p align="right">[[Recursos y licencias de uso|Recursos-y-licencias]]</p>
