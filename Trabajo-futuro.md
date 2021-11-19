@@ -8,4 +8,4 @@
 
 
 
-# <br><p align="right">[[Índice|Home]]</p>
+# <br><p align="right">[[Volver al índice|Home]]</p>
