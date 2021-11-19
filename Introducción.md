@@ -11,3 +11,4 @@ Y si además, ¿aprendiéramos nuevos conocimientos durante el viaje? Obligarse 
 
 <br>_¿Acaso no es el objetivo de todo ser humano, mirar al futuro y convertirnos en una mejor versión de nosotros mismos?_
 ## 
+# <br><p align="right">[[Volver al índice|Home]]</p>
