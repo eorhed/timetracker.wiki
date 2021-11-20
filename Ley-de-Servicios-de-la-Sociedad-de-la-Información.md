@@ -1,6 +1,7 @@
 [**Índice**](Home) > [**Implicaciones legales**](Implicaciones-legales) **> Ley de Servicios de la Sociedad de la Información**
 >* [[Implicaciones legales|Implicaciones legales]]
 >* [[Regulación General de Protección de Datos(RGPD)|Regulación-General-de-Protección-de-Datos(RGPD)]]
+>* [[Acuerdo final de consentimiento del usuario|Acuerdo-final-de-consentimiento-del-usuario]]
 
 ##
 
