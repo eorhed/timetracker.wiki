@@ -5,28 +5,40 @@
 >* [[Trabajo futuro|Trabajo-futuro]]
 
 ##
-# Licencias
-* [Licencia gratuita Visual Studio Code](https://visualstudio.microsoft.com/es/license-terms/devessentials/):
 
-Editor de código perteneciente a Microsoft, selección popular entre desarrolladores web y java.
- [Licencia de Creative Commons Zero (CC0 1.0 Universal)](https://en.wikipedia.org/wiki/Creative_Commons_license): Una licencia de Copyright publico
+
+## Licencias
+
+[Licencia gratuita Visual Studio Code](https://visualstudio.microsoft.com/es/license-terms/devessentials/):
+
+> Editor de código perteneciente a Microsoft, selección popular entre desarrolladores web y _Java_.
+> <br><br>[Licencia de Creative Commons Zero (CC0 1.0 Universal)](https://en.wikipedia.org/wiki/Creative_Commons_license): Una licencia de _Copyright_ pública.
 ##
-* [Licencia gratuita GitHub](https://docs.github.com/en/github/site-policy/github-open-source-applications-terms-and-conditions)
+[Licencia gratuita GitHub](https://docs.github.com/en/github/site-policy/github-open-source-applications-terms-and-conditions)
 
-Sistema de control de versiones para desarrollo colaborativo 
- [Licencia MIT ](https://en.wikipedia.org/wiki/MIT_License): Licencia de software libre permisiva 
+> Sistema de control de versiones para desarrollo colaborativo.
+> <br><br>[Licencia MIT ](https://en.wikipedia.org/wiki/MIT_License): Licencia de software libre permisiva. 
 ##
-* [Licencia gratuita GanttProject](https://github.com/bardsoftware/ganttproject/blob/master/LICENSE)
+[Licencia gratuita GanttProject](https://github.com/bardsoftware/ganttproject/blob/master/LICENSE)
 
-Herramienta de planificación temporal 
-
- [Licencia GPL (GNU General Public License)](https://en.wikipedia.org/wiki/GNU_General_Public_License): Licencia publica general de GNU, software de libre uso
+> Herramienta de planificación temporal. 
+> <br><br>[Licencia GPL (GNU General Public License)](https://en.wikipedia.org/wiki/GNU_General_Public_License): Licencia pública general de _GNU_, software de libre uso.
 ##
-* [Licencia gratuita Google Apps For Work](https://www.google.com/accounts/hosted/en/standard_terms.html)
+[Licencia gratuita Google Apps For Work](https://www.google.com/accounts/hosted/en/standard_terms.html)
 
-Un servicio de Google que proporciona varias aplicaciones de trabajo en un entorno colaborativo 
+> Un servicio de _Google_ que proporciona varias aplicaciones de trabajo en un entorno colaborativo.
+> <br><br>[Licencia priopietaria](https://en.wikipedia.org/wiki/Proprietary_software): Software propietario de _Google_ y solo ellos tienen acceso al código fuente.
 
- [Licencia priopietaria](https://en.wikipedia.org/wiki/Proprietary_software): Software propietario de Google y solo ellos tienen acceso al código fuente
+<p><br/></p>
 
+## Hardware utilizado
+
+<table>
+<tr><th>Integrante</th><th>Procesador</th><th>RAM</th><th>T.Gráfica</th><th>Disco duro</th><th>S.O</th></tr>
+<tr><td>1</td><td>Intel Core i7-10750H CPU @ 2.60GHz</td><td>32 GB</td><td>Nvidia GeForce RTX 2060 VRAM 6Gb GDDR6</td><td>SSD 1 TB</td><td>W10 Pro</td></tr>
+<tr><td>2</td><td>Intel Core i5-7200U CPU @ 2.50GHz</td><td>8 GB</td><td>Intel HD Graphics 620</td><td>SSD 500 GB</td><td>W10 Pro</td></tr>
+<tr><td>3</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>4</td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 # <br><p align="right">[[Trabajo futuro|Trabajo-futuro]]</p>
