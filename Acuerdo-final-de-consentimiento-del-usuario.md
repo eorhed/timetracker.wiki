@@ -1,4 +1,8 @@
 
+[**Índice**](Home) > [**Implicaciones legales**](Implicaciones-legales) **> Acuerdo final de consentimiento del usuario**
+>* [[Implicaciones legales|Implicaciones legales]]
+>* [[Regulación General de Protección de Datos(RGPD)|Regulación-General-de-Protección-de-Datos(RGPD)]]
+>* [[Ley de Servicios de la Sociedad de la Información(LSSI)|Ley-de-Servicios-de-la-Sociedad-de-la-Información]]
 
 
 <br>_Esta aplicación Timetracker está sujeta a la ley RGPD(Regulación General de Protección de Datos) publicada en 2016 y vigente desde 2018._
@@ -45,11 +49,14 @@
 ### El usuario deberá leer, entender y aceptar las siguientes directivas:
 
 
-## Uso de los datos/comercialización
+## 1. Uso de los datos/comercialización
 
-El usuario entiende y acepta que sus datos no serán objetivo de ningún tipo de comercialización, negocio, ni utilización ajena fuera del ámbito de esta aplicación Web.
+1. El usuario entiende y acepta que sus datos no serán objetivo de ningún tipo de comercialización, negocio, ni utilización ajena fuera del ámbito de esta aplicación Web.
 
 
-## Actividad económica
+## 2. Actividad económica
 
-Esta aplicación Timetracker, no desarrolla actividad económica alguna, no tiene como objetivo generar beneficios. Únicamente persigue fines educativos y lúdicos.
+1. Esta aplicación _Timetracker_, no desarrolla actividad económica alguna, no tiene como objetivo generar beneficios. Únicamente persigue fines educativos y lúdicos.
+
+
+# <br><p align="right">[[Volver al índice|Home]]</p>
