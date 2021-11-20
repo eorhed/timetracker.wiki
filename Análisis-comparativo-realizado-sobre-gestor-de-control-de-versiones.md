@@ -1,12 +1,12 @@
 [**Índice**](Home) > [**Herramientas colaborativas**](Herramientas-colaborativas) **> Análisis comparativo sobre gestor de control de versiones**
 >* [[Herramientas colaborativas|Herramientas-colaborativas]]
->* [[Análisis comparativo sobre gestor de documentación|Análisis-comparativo-sobre-gestor-de-documentación]]
+>* [[Análisis comparativo realizado sobre gestor de documentación|Análisis-comparativo-realizado-sobre-gestor-de-documentación]]
 
 ##
 
 <p><br /></p>
 
-* [GitHub](https://github.com/): La plataforma más usada a día de hoy y con la que familiarizados estamos, la opción gratuita permite colaboradores ilimitados y cantidad de repositorios ilimitados. Permite registrar tareas, bugs y objetivos, y asignarles colaboradores. permite etiquetar las peticiones pull y push. Permite hacer comparaciones de código y añadir comentarios al hacer peticiones merge, que servirá para encontrar los cambios con facilidad. Se puede compartir el acceso como colaborador a través de un código e integración con las IDE más populares.
+* [GitHub](https://github.com/): La plataforma más usada a día de hoy y con la que más familiarizados estamos, la opción gratuita permite colaboradores ilimitados y cantidad de repositorios ilimitados. Permite registrar tareas, bugs y objetivos, y asignarles colaboradores. permite etiquetar las peticiones pull y push. Permite hacer comparaciones de código y añadir comentarios al hacer peticiones merge, que servirá para encontrar los cambios con facilidad. Se puede compartir el acceso como colaborador a través de un código e integración con las IDE más populares.
 * [GitLab](https://about.gitlab.com/): Una de las plataformas más usadas para el desarrollo de software. Entre sus ventajas se encuentran un clasificador de tareas algo más avanzado que el de GitHub que te permite saber qué tareas están “para hacer”, cuales “en progreso” y cuales “finalizadas”. Las demás características son similares a las de GitHub.
 * [Bitbucket](https://bitbucket.org/): La plataforma pertenece a Atlassian y tiene buena integración con las demás herramientas de la empresa. La versión gratuita permite 5 usuarios máximos y repositorios privados ilimitados. Esta plataforma es sólo popular entre grandes empresas. Ya que ahí es donde la integración de JIRA para la sincronización de peticiones pull y merge, el chat para desarrolladores y la Wiki es más útil.
 * [AWS CodeCommit](https://aws.amazon.com/es/codecommit/): Herramienta colaborativa con las ventajas de gestor de la consola AWS, además de : la encriptación, el control de acceso y la seguridad de los servidores Amazon s3. La opción gratuita está limitada a 5 usuarios y 50GB de espacio.
