@@ -19,6 +19,10 @@
 
 ## Otros contenidos
 
+* Regulación de la Protección de Datos(RGPD)<br />Fuente: Boletín Oficial del Estado(BOE) sobre regulación de la UE<br />https://www.boe.es/doue/2016/119/L00001-00088.pdf
+
+* Ley de Servicios de la Sociedad de la Información(LSSI)<br />Fuente: Ministerio de Asuntos Económicos y Transformación Digital de España.<br />https://lssi.mineco.gob.es/Paginas/index.aspx
+
 * Biografía Francis Drake<br>Fuente: Wikipedia<br>https://es.wikipedia.org/wiki/Francis_Drake
 
 * COVID-19<br>Fuente: Wikipedia<br>https://es.wikipedia.org/wiki/COVID-19
