@@ -22,4 +22,4 @@ Las bases legales que no nos afectan directamente son aquellas ligadas a la fisc
 La aplicación que estamos desarrollando no está dirigida a uso comercial, no está pensada para hacer uso de datos personales y se ha desarrollado haciendo uso de licencias y elementos gráficos Open Source. Debemos cumplir el contrato de condiciones de uso de estas licencias, además de la protección y privacidad de datos.
 
 
-# <br><p align="right">[[Volver al índice|Home]]</p>
+# <br><p align="right">[[Acuerdo final de consentimiento del usuario|Acuerdo-final-de-consentimiento-del-usuario]]</p>
