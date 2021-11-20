@@ -1,7 +1,7 @@
 [**Índice**](Home) **> Bibliografía**
 
 ##
-&nbsp;<br>
+
 
 ## Tecnologías utilizadas
 
@@ -17,7 +17,7 @@
 
 * Markdown<br>Fuente: Sitio web oficial<br>https://www.markdownguide.org/getting-started/
 
-## Otros contenidos
+## <br>Otros contenidos
 
 * Regulación de la Protección de Datos(RGPD)<br />Fuente: Boletín Oficial del Estado(BOE) sobre regulación de la UE<br />https://www.boe.es/doue/2016/119/L00001-00088.pdf
 
