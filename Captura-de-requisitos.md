@@ -6,4 +6,4 @@
 
 ##
 
-# <br><p align="right">[[Diseño de la base de datos|Base de datos]]</p>
+# <br><p align="right">[[Volver atrás|Diseño-e-implementación]]</p>
