@@ -1,5 +1,7 @@
-[**Índice**](Home)
-  **> Diseño e implementación**
+[**Índice**](Home) > [**Diseño e implementación**](Diseño-e-implementación)
+  **> Diseño de la Base de Datos**
+>* [[Captura de requisitos|Captura-de-requisitos]]
+>* [[Diagrama del modelo de clases|Diagrama-de-Clases]]
 
 ##
 
@@ -7,4 +9,4 @@
 
 <br><p align="center">![Diagrama de la BD](https://i.imgur.com/jlxCgV1.png)</p><p align="center">Figura 4. Diagrama de la BD de TimeTracker</p>
 
-# <br><p align="right">[[Atrás|Diseño e implementación]]</p>
+# <br><p align="right">[[Volver atrás|Diseño-e-implementación]]
