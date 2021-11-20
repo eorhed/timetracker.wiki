@@ -10,7 +10,7 @@ Pero actualmente, que somos proyectos de ingenieros informáticos finalizando su
 
 <br />Las **motivaciones** que nos mueven a la hora de realizar este proyecto son las siguientes:
 
-* Aprender a utilizar correctamente **otros lenguajes de programación** ajenos a la educación impartida en esta escuela, como por ejemplo uno orientado al lado del servidor, como _[PHP](https://www.php.net/manual/es/intro-whatis.php)_. Pero también, aprender sobre _[Markdown](https://www.markdownguide.org/getting-started/)_, que es un lenguaje de etiquetado para Wikis. De este modo, se nos presentaba una buena oportunidad para expandir nuestros conocimientos y **salir de la zona de confort**.
+* Aprender a utilizar correctamente **otros lenguajes de programación** ajenos a la educación impartida en esta escuela, como por ejemplo uno orientado al lado del servidor, como _[PHP](https://www.php.net/manual/es/intro-whatis.php)_. Pero también, aprender sobre _[Markdown](https://www.markdownguide.org/getting-started/)_, que es un lenguaje de marcado para Wikis. De este modo, se nos presentaba una buena oportunidad para expandir nuestros conocimientos y **salir de la zona de confort**.
 
 * Aprender a usar **herramientas colaborativas de control de versiones y gestión de la documentación**. Ser capaces de llevar un control de todo lo que se está haciendo, y además, conseguir transmitir con claridad todo aquello que conforme el proyecto.
 
