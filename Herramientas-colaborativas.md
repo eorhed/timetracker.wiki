@@ -1,6 +1,6 @@
 [**Índice**](Home) **> Herramientas colaborativas**
->* [[Análisis comparativo sobre gestor de control de versiones|Análisis-comparativo-sobre-gestor-de-control-de-versiones]]
->* [[Análisis comparativo sobre gestor de documentación|Análisis-comparativo-sobre-gestor-de-documentación]]
+>* [[Análisis comparativo realizado sobre gestor de control de versiones|Análisis-comparativo-realizado-sobre-gestor-de-control-de-versiones]]
+>* [[Análisis comparativo realizado sobre gestor de documentación|Análisis-comparativo-realizado-sobre-gestor-de-documentación]]
 
 ##
 
@@ -10,9 +10,9 @@ Para desarrollar nuestra aplicación, necesitamos herramientas colaborativas que
 
 ## <br>Elección de herramientas para el desarrollo del proyecto
 
-### <br />* [Análisis comparativo realizado sobre gestor de control de versiones](Análisis-comparativo-sobre-gestor-de-control-de-versiones)
+### <br />* [Análisis comparativo realizado sobre gestor de control de versiones](Análisis-comparativo-realizado-sobre-gestor-de-control-de-versiones)
 
-### <br />* [Análisis comparativo realizado sobre gestor de documentación](Análisis-comparativo-sobre-gestor-de-documentación)
+### <br />* [Análisis comparativo realizado sobre gestor de documentación](Análisis-comparativo-realizado-sobre-gestor-de-documentación)
 
 
 ## <br />Conclusiones
