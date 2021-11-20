@@ -7,7 +7,7 @@
 
 En la realización de cualquier proyecto, siempre van a existir contratiempos, aspectos no previstos por la planificación, fallos originados por la mano del hombre, errores fortuitos originados por los propios procesos tecnológicos, catástrofes imprevistas que puedan dañar los equipos o el software, y para ello, es buena práctica tener **planes de previsión y contingencia** que minimicen el impacto negativo que pueden ocasionar.
 
-Para que los riesgos sean fácilmente registrados, hemos confeccionado una tabla que sirva de guía para poder describir de forma clara y concisa, algunos de los mayores riesgos que puedan dar al traste con el proceso creativo de este trabajo colaborativo.  
+Para que los riesgos sean fácilmente explicados, hemos confeccionado una tabla que sirva de guía para poder describir de forma clara y concisa, algunos de los mayores riesgos que puedan dar al traste con el proceso creativo de este trabajo colaborativo.  
 
 <p><br></p>
 
