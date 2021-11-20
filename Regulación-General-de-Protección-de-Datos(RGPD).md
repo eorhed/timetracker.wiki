@@ -1,9 +1,18 @@
+[**Índice**](Home) > [**Implicaciones legales**](Implicaciones-legales) **> Regulación General de Protección de Datos(RGPD)**
+>* [[Implicaciones legales|Implicaciones legales]]
+>* [[Ley de Servicios de la Sociedad de la Información(LSSI)|Ley-de-Servicios-de-la-Sociedad-de-la-Información]]
+
+##
+
+<p><br /></p>
+
 ## Transparencia e información
 
 La información a los interesados, tanto las condiciones como los tratamientos han de estar explicadas de forma concisa, inteligible, de fácil acceso y con un lenguaje claro y sencillo. Es importante que el acuerdo de consentimiento del usuario sea claro y fácil de entender, de forma que el usuario sea consciente de las implicaciones y consecuencias al aceptar el contrato. 
 
 Hemos redactado nuestro propio [Acuerdo de consentimiento](https://github.com/eorhed/timetracker/wiki/Acuerdo-final-de-consentimiento-del-usuario), que explicita cada una de las directivas que deben entender y aceptar los usuarios de nuestro sistema.
 
+<p><br /></p>
 
 ## Derechos y obligaciones sobre los datos
 
@@ -15,6 +24,7 @@ El usuario tiene derecho a la protección y privacidad de sus datos, así como e
 
 En esta aplicación se cumplen todas estas directivas, ya que por ejemplo, la contraseña es cifrada con algoritmos criptográficos. Los datos de usuario, sólo pueden ser accedidos desde la aplicación, y protegidos por un Sistema de Gestión de Bases de Datos(SGBD) que impide el acceso por medios externos. Se garantiza que un usuario pueda darse de baja y, por consiguiente, todos sus datos y trazas que deje en el sistema, sean eliminados automáticamente. Y finalmente, se garantiza un medio de recabar toda la información que se tiene de un usuario para poder facilitarse a petición.
 
+<p><br /></p>
 
 ## Medidas de responsabilidad activa
 
@@ -22,6 +32,7 @@ Debe haber una valoración y captura de riesgos, donde se recojan los diferentes
 
 El equipo de desarrollo de esta aplicación ha diseñado un Plan de riesgos que garantice medidas de prevención y paliación de los efectos adversos producidos por dichos riesgos. 
 
+<p><br /></p>
 	
 ## Transferencias internacionales
 
@@ -30,6 +41,7 @@ Para las aplicaciones dirigidas al uso comercial existen leyes y protocolos que 
 
 No debemos cumplir esta directiva, ya que no guardamos ni utilizamos datos de cuentas bancarias ni pasarelas de pago digitales, ni similares.
 
+<p><br /></p>
 
 ## Tratamiento de datos de menores
 
@@ -37,8 +49,12 @@ La aplicación está dirigida a un público amplio, y siempre que menores de eda
 
 Como los datos de usuario que usamos en nuestra aplicación son muy limitados no se necesita especial consideración en este área. No obstante, obligamos al hacer el registro, a que el usuario nos informe si es mayor de 14 o no.
 
+<p><br /></p>
 
 ## Rastreo de actividad
 
 Se debe informar explícitamente y de forma clara, el tipo de acciones que se van a desarrollar en cuanto a la trazabilidad y seguimiento de las actividades del usuario dentro del sistema.
 Cumplimos esta directiva, ya que no ejercemos ningún tipo de actividad comercial con la trazabilidad de las actividades del usuario. Únicamente, guardamos una Cookie, en la máquina del cliente, que guarda su nombre de usuario y contraseña, para que el usuario no tenga que estar identificándose en la aplicación cada vez que quiera usarla.
+
+
+# <br><p align="right">[[Ley de Servicios de la Sociedad de la Información(LSSI)|Ley-de-Servicios-de-la-Sociedad-de-la-Información]]</p>
