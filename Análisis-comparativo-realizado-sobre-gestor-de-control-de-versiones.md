@@ -14,4 +14,4 @@
 * [Launchpad](https://launchpad.net/git/): Herramienta con versión gratuita y de pago de _Canonical_, principalmente usado para proyectos de _Ubuntu_. Tiene ventajas sobre las demás alternativas a la hora de registrar reportes de bugs.
 * [Google Cloud Source Repositories](https://cloud.google.com/source-repositories/): Tiene ciertas ventajas para nosotros como los audit logs detallados, la sincronización automática y la seguridad de los servidores de Google. Sin embargo, solamente es gratis durante 12 meses limitados a 5 usuarios con acceso. 
 
-# <br><p align="right">[[Análisis comparativo sobre gestor de documentación|Análisis-comparativo-sobre-gestor-de-documentación]]</p>
+# <br><p align="right">[[Análisis comparativo sobre gestor de documentación|Análisis-comparativo-realizado-sobre-gestor-de-documentación]]</p>
