@@ -35,10 +35,10 @@
 
 <table>
 <tr><th>Integrante</th><th>Procesador</th><th>RAM</th><th>T.Gráfica</th><th>Disco duro</th><th>S.O</th></tr>
-<tr><td>1</td><td>Intel Core i7-10750H CPU @ 2.60GHz</td><td>32 GB</td><td>Nvidia GeForce RTX 2060 VRAM 6Gb GDDR6</td><td>SSD 1 TB</td><td>W10 Pro</td></tr>
-<tr><td>2</td><td>Intel Core i5-7200U CPU @ 2.50GHz</td><td>8 GB</td><td>Intel HD Graphics 620</td><td>SSD 500 GB</td><td>W10 Pro</td></tr>
-<tr><td>3</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>4</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td align="center">1</td><td>Intel Core i7-10750H CPU @ 2.60GHz</td><td>32 GB</td><td>Nvidia GeForce RTX 2060 6Gb GDDR6</td><td>SSD 1 TB</td><td>W10 Pro</td></tr>
+<tr><td align="center">2</td><td>Intel Core i5-7200U CPU @ 2.50GHz</td><td>8 GB</td><td>Intel HD Graphics 620</td><td>SSD 500 GB</td><td>W10 Pro</td></tr>
+<tr><td align="center">3</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td align="center">4</td><td></td><td></td><td></td><td></td><td></td></tr>
 </table>
 
 # <br><p align="right">[[Trabajo futuro|Trabajo-futuro]]</p>
