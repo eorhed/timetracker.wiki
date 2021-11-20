@@ -27,18 +27,35 @@
 [Licencia gratuita Google Apps For Work](https://www.google.com/accounts/hosted/en/standard_terms.html)
 
 > Un servicio de _Google_ que proporciona varias aplicaciones de trabajo en un entorno colaborativo.
-> <br><br>[Licencia priopietaria](https://en.wikipedia.org/wiki/Proprietary_software): Software propietario de _Google_ y solo ellos tienen acceso al código fuente.
+> <br><br>[Licencia propietaria](https://en.wikipedia.org/wiki/Proprietary_software): Software propietario de _Google_ y solo ellos tienen acceso al código fuente.
 
 <p><br/></p>
 
-## Hardware utilizado
+## Recursos utilizados
+
+### Iconos
+
+[Bootstrap](https://getbootstrap.com/)
+> Repositorio y librería de herramientas de código abierto para diseño de sitios y aplicaciones web
+> <br><br>[Licencia MIT ](https://en.wikipedia.org/wiki/MIT_License): Licencia de software libre permisiva. 
+
+### Fuentes
+
+[Technology](https://dl.dafont.com/dl/?f=technology_2)
+> [Dafont.com](https://www.dafont.com): Biblioteca de fuentes<br>
+> <br>Autor: Vladimir Nikolic
+> <br><br>Licencia: Gratis para uso personal.
+
+## <br>Hardware utilizado
 
 <table>
 <tr><th>Integrante</th><th>Procesador</th><th>RAM</th><th>T.Gráfica</th><th>Disco duro</th><th>S.O</th></tr>
 <tr><td align="center">1</td><td>Intel Core i7-10750H CPU @ 2.60GHz</td><td>32 GB</td><td>Nvidia GeForce RTX 2060 6Gb GDDR6</td><td>SSD 1 TB</td><td>W10 Pro</td></tr>
 <tr><td align="center">2</td><td>Intel Core i5-7200U CPU @ 2.50GHz</td><td>8 GB</td><td>Intel HD Graphics 620</td><td>SSD 500 GB</td><td>W10 Pro</td></tr>
 <tr><td align="center">3</td><td>AMD Ryzen 5 5500u</td><td>8 GB</td><td>Vega Integrated Graphics</td><td>SSD 512 GB</td><td>POP!_OS 21.04</td></tr>
-<tr><td align="center">4</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td align="center">4</td><td>AMD Ryzen 7 2700</td><td>16 GB</td><td>AMD RX 580 8GB</td><td>SSD 256 GB</td><td>Linux Mint 19.3 Cinnamon</td></tr>
 </table>
+
+
 
 # <br><p align="right">[[Trabajo futuro|Trabajo-futuro]]</p>
