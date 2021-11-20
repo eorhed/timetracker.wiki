@@ -1,6 +1,6 @@
 [**Índice**](Home) > [**Herramientas colaborativas**](Herramientas-colaborativas) **> Análisis comparativo sobre gestor de documentación**
 >* [[Herramientas colaborativas|Herramientas-colaborativas]]
->* [[Análisis comparativo sobre gestor de documentación|Análisis-comparativo-sobre-gestor-de-control-de-versiones]]
+>* [[Análisis comparativo realizado sobre gestor de documentación|Análisis-comparativo-realizado-sobre-gestor-de-control-de-versiones]]
 
 ##
 
