@@ -19,4 +19,6 @@ Bienvenidos a la Wiki de TimeTracker!
 
 - [[Conclusiones|Resumen-de-las-conclusiones]]
 
+- [[Manual de instalación|Manual-de-instalación]]
+
 - [[Bibliografía|Bibliografía]]
