@@ -1,3 +1,8 @@
+[**Índice**](Home) > [**Diseño e implementación**](Diseño-e-implementación)
+  **> Implementación**
+
+##
+
 En esta sección, explicaremos brevemente en lenguaje **pseudocódigo**, uno de los algoritmos claves en la aplicación Timetracker. 
 
 <br>Al cargar la página _trackear.php_ desencadena en las siguiente secuencia de acciones:
@@ -26,3 +31,5 @@ En esta sección, explicaremos brevemente en lenguaje **pseudocódigo**, uno de 
 
 9. Si usuario pulsa Nuevo seguimiento
    > repetir desde 5
+
+# <br><p align="right">[[Volver al índice|Home]]</p>
