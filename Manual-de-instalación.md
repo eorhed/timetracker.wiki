@@ -23,7 +23,7 @@
 > Descargará el directorio de la aplicación web Timetracker.
 
 
-3.- Activar servicios de servidor web Apache y servidor de bases de datos MySQL/MariaDB
+3 . Activar servicios de servidor web Apache y servidor de bases de datos MySQL/MariaDB
 
 > Menú inicio -> Ejecutar la aplicación XAMPP-control
 
@@ -32,7 +32,7 @@
 > **Esperar a que se pongan en verde**, estado que indica que están en funcionamiento
 
 
-3-Importar archivo bd.sql con la BD de la aplicación Timetracker.
+4 . Importar archivo bd.sql con la BD de la aplicación Timetracker.
 
 > Abrimos el navegador e introducimos http://localhost/phpmyadmin
 
