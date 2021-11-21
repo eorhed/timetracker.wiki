@@ -32,4 +32,4 @@ En esta sección, explicaremos brevemente en lenguaje **pseudocódigo**, uno de 
 9. Si usuario pulsa Nuevo seguimiento
    > repetir desde 5
 
-# <br><p align="right">[[Volver al índice|Home]]</p>
+# <br><p align="right">[[Volver atrás|Diseño-e-implementación]]</p>
