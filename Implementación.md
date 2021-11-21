@@ -1,6 +1,6 @@
-En esta sección, explicaremos brevemente en **lenguaje pseudocódigo**, uno de los algoritmos claves en la aplicación Timetracker. 
+En esta sección, explicaremos brevemente en lenguaje **pseudocódigo**, uno de los algoritmos claves en la aplicación Timetracker. 
 
-Al cargar la página _trackear.php_ desencadena en las siguiente secuencia de acciones:
+<br>Al cargar la página _trackear.php_ desencadena en las siguiente secuencia de acciones:
 
 
 1. Cargar las actividades del usuario que tienen tareas asignadas a las actividades
