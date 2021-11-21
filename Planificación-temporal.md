@@ -9,7 +9,7 @@ La **planificación temporal** es un documento donde se desglosan cada una de la
 	
 Mediante el uso de la aplicación _[[Gantt Project|Recursos-y-licencias]]_, aplicación gratuita a disposición de cualquier persona, hemos desarrollado una línea temporal donde detallamos todo lo explicado anteriormente.
 
-<br><p align="center">![Planificación temporal de la aplicación TimeTracker](https://i.imgur.com/RIJ6U5W.png)</p><p align="center">_[Figura 3. Diagrama GANTT de planificación temporal](https://i.imgur.com/RIJ6U5W.png)_</p>
+<br><p align="center">![Planificación temporal de la aplicación TimeTracker](https://i.imgur.com/f5y2tEe.png)</p><p align="center">_[Figura 3. Diagrama GANTT de planificación temporal](https://i.imgur.com/RIJ6U5W.png)_</p>
 
 <br>Todas las tareas descritas están desarrolladas por los cuatro integrantes del equipo _TimeTracker_. Sin embargo, en el ámbito de la implementación cabe destacar que se han subdividido en 4 grupos. Por otra parte, la tarea de Formación se ha realizado debido a la novedad del lenguaje usado, donde cada uno de los integrantes se ha formado en el uso de PHP.
 
